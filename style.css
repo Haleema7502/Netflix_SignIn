@@ -1,0 +1,88 @@
+body{
+    font-family: sans-serif;
+    color: white;
+    background: linear-gradient(rgba(0,0,0, 0.4), rgba(0, 0, 0, 0.4)), url(Background.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: left;
+    z-index: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+.logo{
+    color: #e50914;
+    font-family: 'Bebas Neue' , sans-serif;
+    font-weight:bolder;
+    font-size: 30px;
+    text-decoration: none;
+    transform: skewX(-6deg);
+    padding: 10px 20px;
+}
+.netflix{
+    margin-top: 25px;
+}
+.container{
+    width: 280px;
+    text-align: left;
+    background-color: rgb(0, 0, 0, 0.85);
+    padding: 40px;
+    margin: 60px;
+    z-index: 2;
+    border-radius: 5px;
+}
+.sign-in{
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+#info{
+    margin-top: 20px;
+}
+.info{
+    display: inline-block;
+    width: 260px;
+    height: 38px;
+    background-color: rgb(51, 51, 51);
+    color: white;
+    border-radius: 5px;
+    border: 0px;
+    padding: 0px 0px 0px 15px;
+}
+.signInButton{
+    display: inline-block;
+    width: 276px;
+    height: 45px;
+    background-color: rgb(228, 0, 0);
+    border-radius: 5px;
+    border: 0px;
+    text-align: center;
+    font-size: 15px ;
+    color: white;
+    margin:25px 0px 5px 0px;
+}
+.checkbox{
+    font-size: 14px;
+    color: rgb(123, 123, 123);
+}
+fieldset a {
+    font-size: 14px;
+    margin-left: 80px;
+    text-decoration: none;
+    color: rgb(123, 123, 123);
+}
+fieldset{
+    border: 0px solid;
+    width: 260px;
+    padding: 0px;
+}
+.para{
+    width: 250px;
+    margin: 40px 0px 30px 0px;
+    color: rgb(123, 123, 123);
+}
+.p1 span{
+    font-weight: 550;
+    color: white;
+}
+.p2{
+    font-size: 12px;
+}
